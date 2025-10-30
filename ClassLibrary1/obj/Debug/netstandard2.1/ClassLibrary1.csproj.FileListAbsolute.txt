@@ -1,0 +1,9 @@
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\bin\Debug\netstandard2.1\ClassLibrary1.deps.json
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\obj\Debug\netstandard2.1\ClassLibrary1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\obj\Debug\netstandard2.1\ClassLibrary1.AssemblyInfoInputs.cache
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\obj\Debug\netstandard2.1\ClassLibrary1.AssemblyInfo.cs
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\bin\Debug\netstandard2.1\ClassLibrary1.dll
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\bin\Debug\netstandard2.1\ClassLibrary1.pdb
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\obj\Debug\netstandard2.1\ClassLibrary1.csproj.CoreCompileInputs.cache
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\obj\Debug\netstandard2.1\ClassLibrary1.dll
+C:\Dev\MemoizationBenchmarking\ClassLibrary1\obj\Debug\netstandard2.1\ClassLibrary1.pdb

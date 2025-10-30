@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MemoizationBenchmarking", "MemoizationBenchmarking\MemoizationBenchmarking.csproj", "{6A2EAAD1-4E40-41E3-85C3-3A74F2DAAC09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MemoizationBenchmarking.Test", "MemoizationBenchmarking.Test\MemoizationBenchmarking.Test.csproj", "{2CAFCBBB-8138-4E96-B643-8D0F1874E8F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MemoryMapping", "MemoryMapping\MemoryMapping.csproj", "{D76F8FB4-4352-4BAD-BE2A-2F48BC4FB986}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MemoryMapping2", "MemoryMapping2\MemoryMapping2.csproj", "{3E0BB3C1-64E2-4556-8E15-22A6A29F511C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MemoryMappedFileCollections", "MemoryMappedFileCollections\MemoryMappedFileCollections.csproj", "{F71DBA40-0026-44FB-871A-B296D747C490}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{A2B37CDB-1FCD-4E74-BAB3-3C53F30ABE00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibrary1\ClassLibrary1.csproj", "{56400393-8B21-482A-B007-798B8EC2D0BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A2EAAD1-4E40-41E3-85C3-3A74F2DAAC09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A2EAAD1-4E40-41E3-85C3-3A74F2DAAC09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A2EAAD1-4E40-41E3-85C3-3A74F2DAAC09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A2EAAD1-4E40-41E3-85C3-3A74F2DAAC09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CAFCBBB-8138-4E96-B643-8D0F1874E8F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CAFCBBB-8138-4E96-B643-8D0F1874E8F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CAFCBBB-8138-4E96-B643-8D0F1874E8F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CAFCBBB-8138-4E96-B643-8D0F1874E8F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D76F8FB4-4352-4BAD-BE2A-2F48BC4FB986}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D76F8FB4-4352-4BAD-BE2A-2F48BC4FB986}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D76F8FB4-4352-4BAD-BE2A-2F48BC4FB986}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D76F8FB4-4352-4BAD-BE2A-2F48BC4FB986}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E0BB3C1-64E2-4556-8E15-22A6A29F511C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E0BB3C1-64E2-4556-8E15-22A6A29F511C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E0BB3C1-64E2-4556-8E15-22A6A29F511C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E0BB3C1-64E2-4556-8E15-22A6A29F511C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F71DBA40-0026-44FB-871A-B296D747C490}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F71DBA40-0026-44FB-871A-B296D747C490}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F71DBA40-0026-44FB-871A-B296D747C490}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F71DBA40-0026-44FB-871A-B296D747C490}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2B37CDB-1FCD-4E74-BAB3-3C53F30ABE00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2B37CDB-1FCD-4E74-BAB3-3C53F30ABE00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2B37CDB-1FCD-4E74-BAB3-3C53F30ABE00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2B37CDB-1FCD-4E74-BAB3-3C53F30ABE00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56400393-8B21-482A-B007-798B8EC2D0BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56400393-8B21-482A-B007-798B8EC2D0BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56400393-8B21-482A-B007-798B8EC2D0BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56400393-8B21-482A-B007-798B8EC2D0BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

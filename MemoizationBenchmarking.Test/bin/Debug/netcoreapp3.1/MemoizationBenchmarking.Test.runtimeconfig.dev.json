@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\JonaL\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\JonaL\\.nuget\\packages"
+    ]
+  }
+}

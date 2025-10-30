@@ -1,0 +1,7 @@
+C:\Dev\MemoizationBenchmarking\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.deps.json
+C:\Dev\MemoizationBenchmarking\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.runtimeconfig.json
+C:\Dev\MemoizationBenchmarking\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\MemoizationBenchmarking\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Dev\MemoizationBenchmarking\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfo.cs
+C:\Dev\MemoizationBenchmarking\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.genruntimeconfig.cache
+C:\Dev\MemoizationBenchmarking\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.csproj.CoreCompileInputs.cache

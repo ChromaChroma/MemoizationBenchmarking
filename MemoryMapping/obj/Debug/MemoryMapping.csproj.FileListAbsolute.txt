@@ -1,0 +1,11 @@
+C:\Dev\MemoizationBenchmarking\MemoryMapping\bin\Debug\MemoryMapping.exe
+C:\Dev\MemoizationBenchmarking\MemoryMapping\bin\Debug\MemoryMapping.pdb
+C:\Dev\MemoizationBenchmarking\MemoryMapping\obj\Debug\MemoryMapping.exe
+C:\Dev\MemoizationBenchmarking\MemoryMapping\obj\Debug\MemoryMapping.pdb
+C:\Dev\MemoizationBenchmarking\MemoryMapping\bin\Debug\Newtonsoft.Json.dll
+C:\Dev\MemoizationBenchmarking\MemoryMapping\bin\Debug\Newtonsoft.Json.xml
+C:\Dev\MemoizationBenchmarking\MemoryMapping\bin\Debug\MemoryMappedFileCollections.dll
+C:\Dev\MemoizationBenchmarking\MemoryMapping\bin\Debug\MemoryMappedFileCollections.pdb
+C:\Dev\MemoizationBenchmarking\MemoryMapping\obj\Debug\MemoryMapping.csproj.AssemblyReference.cache
+C:\Dev\MemoizationBenchmarking\MemoryMapping\obj\Debug\MemoryMapping.csproj.CoreCompileInputs.cache
+C:\Dev\MemoizationBenchmarking\MemoryMapping\obj\Debug\MemoryMa.01B4F36F.Up2Date

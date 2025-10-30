@@ -1,0 +1,13 @@
+C:\Dev\MemoizationBenchmarking\MemoryMappedFileCollections\bin\Debug\MemoryMappedFileCollections.dll
+C:\Dev\MemoizationBenchmarking\MemoryMappedFileCollections\bin\Debug\MemoryMappedFileCollections.pdb
+C:\Dev\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.dll
+C:\Dev\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.pdb
+C:\Dev\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.csproj.AssemblyReference.cache
+C:\Dev\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.csproj.CoreCompileInputs.cache
+C:\Dev\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.csprojResolveAssemblyReference.cache
+C:\Dev\stryker-thesis-analysis-\thesis-experiment-projects\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.csproj.AssemblyReference.cache
+C:\Dev\stryker-thesis-analysis-\thesis-experiment-projects\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.csproj.CoreCompileInputs.cache
+C:\Dev\stryker-thesis-analysis-\thesis-experiment-projects\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.dll
+C:\Dev\stryker-thesis-analysis-\thesis-experiment-projects\MemoizationBenchmarking\MemoryMappedFileCollections\obj\Debug\MemoryMappedFileCollections.pdb
+C:\Dev\stryker-thesis-analysis-\thesis-experiment-projects\MemoizationBenchmarking\MemoryMappedFileCollections\bin\Debug\MemoryMappedFileCollections.dll
+C:\Dev\stryker-thesis-analysis-\thesis-experiment-projects\MemoizationBenchmarking\MemoryMappedFileCollections\bin\Debug\MemoryMappedFileCollections.pdb
